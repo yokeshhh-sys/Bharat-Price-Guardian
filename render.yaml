@@ -3,7 +3,7 @@ services:
     name: price-guardian
     env: node
     plan: free
-    buildCommand: npm install
+    buildCommand: npm install && cd client && npm install && npm run build && cd ..
     startCommand: npm start
     envVars:
       - key: PORT
